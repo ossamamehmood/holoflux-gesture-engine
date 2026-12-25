@@ -13,7 +13,7 @@
   <img src=".github/Holoflux.gif" alt="HoloFlux Preview" width="100%" style="border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.5); border: 1px solid rgba(255,255,255,0.1);">
 
   <h3>
-    <a href="https://holoflux-gesture-engine.vercel.app/">🔴 LAUNCH LIVE EXPERIENCE</a>
+    <a href="https://ossamamehmood.github.io/holoflux-gesture-engine/">🔴 LAUNCH LIVE EXPERIENCE</a>
     <span> | </span>
     <a href="https://github.com/ossamamehmood/holoflux-gesture-engine/issues">🐛 Report Bug</a>
   </h3>
